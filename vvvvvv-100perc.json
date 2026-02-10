@@ -1,0 +1,15 @@
+{
+    "name": "100%",
+    "gamefile": "vvvvvv.json",
+    "start" : "gamestart",
+    "reset" : "menu",
+    "route": {
+        "spacestation1": {},
+        "warpzone": {},
+        "lab_telejump": {},
+        "tower_telejump": {},
+        "intermission1": {},
+        "spacestation2": {},
+        "gamecompletealltrinkets": {}
+    }
+}

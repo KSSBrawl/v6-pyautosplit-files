@@ -1,0 +1,13 @@
+{
+    "name": "Any%",
+    "gamefile": "vvvvvv.json",
+    "start" : "gamestart",
+    "reset" : "menu",
+    "route": {
+        "spacestation2": {},
+        "tower": {},
+        "spacestation1": {},
+        "warpzone": {},
+        "gamecomplete": {}
+    }
+}

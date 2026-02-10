@@ -1,0 +1,16 @@
+{
+    "name": "No Death Mode (Any%)",
+    "gamefile": "vvvvvv.json",
+    "start" : "ndmgamestart",
+    "reset" : "menu",
+    "route": {
+        "spacestation1": {},
+        "spacestation2": {},
+        "warpzone": {},
+        "intermission1": {},
+        "laboratory": {},
+        "intermission2": {},
+        "tower": {},
+        "gamecomplete": {}
+    }
+}

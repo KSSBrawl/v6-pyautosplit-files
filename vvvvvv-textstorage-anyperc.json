@@ -1,0 +1,10 @@
+{
+    "name": "Text Storage (Any%)",
+    "gamefile": "vvvvvv.json",
+    "start" : "gamestart",
+    "reset" : "menu",
+    "route": {
+        "spacestation1": {},
+        "hello": {}
+    }
+}

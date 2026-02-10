@@ -1,0 +1,368 @@
+{
+    "name": "VVVVVV",
+    "command": "~/.steam/steam/steamapps/common/vvvvvv/VVVVVV",
+    "cwd": "~/.steam/steam/steamapps/common/vvvvvv/",
+    "frequency": "1000",
+    "time": "(hours * 60 + minutes) * 60 + seconds + frames/30",
+    "variables": {
+        "frames": {
+            "type": "memory",
+            "address": "0x6f8734",
+            "signed": true
+        },
+        "seconds": {
+            "type": "memory",
+            "address": "0x6f8738",
+            "signed": true
+        },
+        "minutes": {
+            "type": "memory",
+            "address": "0x6f873c",
+            "signed": true
+        },
+        "hours": {
+            "type": "memory",
+            "address": "0x6f8740",
+            "signed": true
+        },
+        "fadetomode": {
+            "type": "memory",
+            "address": "0x6cba40",
+            "signed": true
+        },
+        "gotomode": {
+            "type": "memory",
+            "address": "0x6cba38",
+            "signed": true
+        },
+        "timetrialcountdown": {
+            "type": "memory",
+            "address": "0x6f88d4",
+            "signed": true
+        },
+        "finalstretch": {
+            "type": "bool",
+            "address": "0x6e6491"
+        },
+        "state": {
+            "type": "memory",
+            "address": "0x6f86e4",
+            "signed": true
+        },
+        "txt__M_start": {
+            "type": "memory",
+            "address": "0x8dc658",
+            "length": 8
+        },
+        "txt__M_start__M_p": {
+            "type": "memory",
+            "address": "txt__M_start + 0x00",
+            "length": 8
+        },
+        "firstTextLineSmall": {
+            "type": "memory",
+            "address": "txt__M_start + 0x10",
+            "length": 7,
+            "byteorder": "big"
+        },
+        "firstTextLineLarge": {
+            "type": "memory",
+            "address": "txt__M_start__M_p + 0x00",
+            "length": 7,
+            "byteorder": "big"
+        },
+        "teleport_to_x": {
+            "type": "memory",
+            "address": "0x6f879c",
+            "signed": true
+        },
+        "teleport_to_y": {
+            "type": "memory",
+            "address": "0x6f87a0",
+            "signed": true
+        },
+        "collect_0": {
+            "type": "bool",
+            "address": "0x6e41dc+0x00"
+        },
+        "collect_1": {
+            "type": "bool",
+            "address": "0x6e41dc+0x01"
+        },
+        "collect_2": {
+            "type": "bool",
+            "address": "0x6e41dc+0x02"
+        },
+        "collect_3": {
+            "type": "bool",
+            "address": "0x6e41dc+0x03"
+        },
+        "collect_4": {
+            "type": "bool",
+            "address": "0x6e41dc+0x04"
+        },
+        "collect_5": {
+            "type": "bool",
+            "address": "0x6e41dc+0x05"
+        },
+        "collect_6": {
+            "type": "bool",
+            "address": "0x6e41dc+0x06"
+        },
+        "collect_7": {
+            "type": "bool",
+            "address": "0x6e41dc+0x07"
+        },
+        "collect_8": {
+            "type": "bool",
+            "address": "0x6e41dc+0x08"
+        },
+        "collect_9": {
+            "type": "bool",
+            "address": "0x6e41dc+0x09"
+        },
+        "collect_10": {
+            "type": "bool",
+            "address": "0x6e41dc+0x0a"
+        },
+        "collect_11": {
+            "type": "bool",
+            "address": "0x6e41dc+0x0b"
+        },
+        "collect_12": {
+            "type": "bool",
+            "address": "0x6e41dc+0x0c"
+        },
+        "collect_13": {
+            "type": "bool",
+            "address": "0x6e41dc+0x0d"
+        },
+        "collect_14": {
+            "type": "bool",
+            "address": "0x6e41dc+0x0e"
+        },
+        "collect_15": {
+            "type": "bool",
+            "address": "0x6e41dc+0x0f"
+        },
+        "collect_16": {
+            "type": "bool",
+            "address": "0x6e41dc+0x10"
+        },
+        "collect_17": {
+            "type": "bool",
+            "address": "0x6e41dc+0x11"
+        },
+        "collect_18": {
+            "type": "bool",
+            "address": "0x6e41dc+0x12"
+        },
+        "collect_19": {
+            "type": "bool",
+            "address": "0x6e41dc+0x13"
+        },
+        "gamestate": {
+            "type": "memory",
+            "address": "0x6f86f0",
+            "signed": true
+        },
+        "ingame_titlemode": {
+            "type": "bool",
+            "address": "0x6f9262",
+            "signed": true
+        },
+        "bestrank_0": {
+            "type": "memory",
+            "address": "0x6f89e8+0x00",
+            "signed": true
+        },
+        "bestrank_1": {
+            "type": "memory",
+            "address": "0x6f89e8+0x04",
+            "signed": true
+        },
+        "bestrank_2": {
+            "type": "memory",
+            "address": "0x6f89e8+0x08",
+            "signed": true
+        },
+        "bestrank_3": {
+            "type": "memory",
+            "address": "0x6f89e8+0x0c",
+            "signed": true
+        },
+        "bestrank_4": {
+            "type": "memory",
+            "address": "0x6f89e8+0x10",
+            "signed": true
+        },
+        "bestrank_5": {
+            "type": "memory",
+            "address": "0x6f89e8+0x14",
+            "signed": true
+        },
+        "swnbestrank": {
+            "type": "memory",
+            "address": "0x6f8874",
+            "signed": true
+        }
+    },
+    "events": {
+        "gamestart": {
+            "name": "Game Start",
+            "trigger": "not state.fadetomode and oldstate.fadetomode and state.gotomode == 0"
+        },
+        "ndmgamestart": {
+            "name": "No Death Mode Game Start",
+            "trigger": "not state.fadetomode and oldstate.fadetomode and state.gotomode == 10"
+        },
+        "menu": {
+            "name": "Menu",
+            "trigger": "state.gamestate == 1"
+        },
+        "tower_telejump": {
+            "name": "Telejump into Tower",
+            "trigger": "state.state == 4050 and state.teleport_to_x == 8 and state.teleport_to_y == 11"
+        },
+        "lab_telejump": {
+            "name": "Telejump into Lab",
+            "trigger": "state.state == 4050 and state.teleport_to_x == 0 and state.teleport_to_y == 0"
+        },
+        "spacestation1": {
+            "name": "Space Station 1",
+            "trigger": "state.state == 4091"
+        },
+        "laboratory": {
+            "name": "Laboratory",
+            "trigger": "state.state == 3040"
+        },
+        "spacestation2": {
+            "name": "Space Station 2",
+            "trigger": "state.state == 3020"
+        },
+        "intermission1": {
+            "name": "Intermission 1",
+            "trigger": "state.state == 3085"
+        },
+        "warpzone": {
+            "name": "Warp Zone",
+            "trigger": "state.state == 3006"
+        },
+        "intermission2": {
+            "name": "Intermission 2",
+            "trigger": "state.state == 3080"
+        },
+        "tower": {
+            "name": "Tower",
+            "trigger": "state.state == 3060"
+        },
+        "finalstretch": {
+            "name": "Final Stretch",
+            "trigger": "state.finalstretch"
+        },
+        "gamecomplete": {
+            "name": "Game Complete",
+            "trigger": "state.state == 3503"
+        },
+        "ndmgamecomplete": {
+            "name": "Game Complete (No Death Mode)",
+            "trigger": "state.state == 3503"
+        },
+        "gamecompletealltrinkets": {
+            "name": "Game Complete (100%)",
+            "trigger": "state.state == 3503 and collect_0 and and collect_1 and collect_2 and collect_3 and collect_4 and collect_5 and collect_6 and collect_7 and collect_8 and collect_9 and collect_10 and collect_11 and collect_12 and collect_13 and collect_14 and collect_15 and collect_16 and collect_17 and collect_18 and collect_19"
+        },
+        "secret_to_nobody": {
+            "name": "Trinket - It's a Secret to Nobody",
+            "trigger": "state.collect_0"
+        },
+        "trench_warfare": {
+            "name": "Trinket - Trench Warfare",
+            "trigger": "state.collect_1"
+        },
+        "worth_the_challenge": {
+            "name": "Trinket - Young Man, It's Worth the Challenge",
+            "trigger": "state.collect_9"
+        },
+        "lab_maze": {
+            "name": "Trinket - Lab Maze",
+            "trigger": "state.collect_14"
+        },
+        "tantalizing_trinket": {
+            "name": "Trinket - The Tantalizing Trinket",
+            "trigger": "state.collect_10"
+        },
+        "purest_unobtainium": {
+            "name": "Trinket - Purest Unobtainium",
+            "trigger": "state.collect_11"
+        },
+        "victoria_vitellary": {
+            "name": "Trinket - Victoria/Vitellary",
+            "trigger": "state.collect_18"
+        },
+        "elephant": {
+            "name": "Trinket - Elephant",
+            "trigger": "state.collect_17"
+        },
+        "one_way_room": {
+            "name": "Trinket - One Way Room",
+            "trigger": "state.collect_2"
+        },
+        "keep_coming_back": {
+            "name": "Trinket - You Just Keep Coming Back",
+            "trigger": "state.collect_3"
+        },
+        "clarion_call": {
+            "name": "Trinket - Clarion Call",
+            "trigger": "state.collect_4"
+        },
+        "dtthw": {
+            "name": "Trinket - Doing Things the Hard Way",
+            "trigger": "state.collect_5"
+        },
+        "prize_for_the_reckless": {
+            "name": "Trinket - Prize for the Reckless",
+            "trigger": "state.collect_6"
+        },
+        "cave_1": {
+            "name": "Trinket - Cave 1",
+            "trigger": "state.collect_15"
+        },
+        "cave_2": {
+            "name": "Trinket - Cave 2",
+            "trigger": "state.collect_16"
+        },
+        "cave_3": {
+            "name": "Trinket - Cave 3",
+            "trigger": "state.collect_13"
+        },
+        "edge_games": {
+            "name": "Trinket - Edge Games",
+            "trigger": "state.collect_12"
+        },
+        "tower_1": {
+            "name": "Trinket - Tower 1",
+            "trigger": "state.collect_7"
+        },
+        "tower_2": {
+            "name": "Trinket - Tower 2",
+            "trigger": "state.collect_8"
+        },
+        "v": {
+            "name": "Trinket - V",
+            "trigger": "state.collect_19"
+        },
+        "allvranks": {
+            "name": "All V Ranks Obtained",
+            "trigger": "state.bestrank_0 == 3 and state.bestrank_1 == 3 and state.bestrank_2 == 3 and state.bestrank_3 == 3 and state.bestrank_4 == 3 and state.bestrank_5 == 3"
+        },
+        "supergravitron1minute": {
+            "name": "Super Gravitron 1 Minute",
+            "trigger": "state.swnbestrank == 6"
+        },
+        "hello": {
+            "name": "\"Hello!\"",
+            "trigger": "state.firstTextLineSmall == 0x48656c6c6f2100 or state.firstTextLineLarge == 0x48656c6c6f2100" 
+        }
+    }
+}
